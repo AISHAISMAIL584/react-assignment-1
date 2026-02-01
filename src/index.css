@@ -1,13 +1,152 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* navbar*/
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+  background:#142e6c;
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+  /* background-color: red; */
+}
+ /* .navbar{
+  background: red;
+  height: 80px;
+  color: black;
+} */
+
+
+
+
+.logo{
+  font-size:24px;
+  font-weight:600;
+  color:#ffffff;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.navbar ul{
+  display:flex;
+  gap:30px;
+  list-style:none;
+
+}
+
+.navbar li{
+  cursor:pointer;
+  font-weight:500;
+}
+
+.nav-btn{
+  padding:10px 20px;
+  border:none;
+  background:#5f27cd;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+/* hero*/
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 120px 80px;
+  background: linear-gradient(#142e6c, #0f1f4c);
+  flex-wrap: wrap; /* responsive ke liye */
+}
+
+.hero-content {
+  max-width: 500px;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-primary {
+  padding: 12px 26px;
+  background: #5f27cd;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  padding: 12px 26px;
+  background: transparent;
+  border: 2px solid #5f27cd;
+  color: #5f27cd;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* HERO IMAGE & OVERLAP */
+.hero-image {
+  position: relative;
+  width: 320px; /* size adjust kar sakti ho */
+  height: 500px; /* parent height fix */
+  margin: 0 auto;
+}
+
+.hero-image img {
+  position: absolute;
+  width: 200px;
+  transition: all 0.3s ease;
+}
+
+.phone-1 {
+  top: 0;
+  left: 50px;
+  z-index: 2;
+}
+
+.phone-2 {
+  top: 50px;
+  left: 0;
+  z-index: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 80px 20px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 250px;
+    height: 350px;
+    margin-top: 40px;
+  }
+
+  .phone-1 {
+    top: 0;
+    left: 40px;
+  }
+
+  .phone-2 {
+    top: 40px;
+    left: 0;
+  }
 }
